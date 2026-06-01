@@ -1,0 +1,16 @@
+{
+  "name": "tabla-de-registro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "set ELECTRON_RUN_AS_NODE=& electron --disable-gpu --disable-software-rasterizer ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^42.3.0"
+  }
+}
